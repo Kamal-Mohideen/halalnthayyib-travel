@@ -101,6 +101,57 @@ export default function Home() {
         </div>
       </section>
 
+{/* Why Choose Us */}
+<section className="bg-white py-20">
+  <div className="max-w-6xl mx-auto px-6">
+
+    <h3 className="text-4xl font-bold text-center mb-12">
+      Why Choose HALAL'N THAYYIB Travel?
+    </h3>
+
+    <div className="grid md:grid-cols-4 gap-6">
+
+      <div className="p-6 border rounded-xl shadow">
+        <h4 className="text-xl font-bold mb-3">
+          🕌 Muslim Friendly
+        </h4>
+        <p>
+          Travel designed with halal food and prayer facilities in mind.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-xl shadow">
+        <h4 className="text-xl font-bold mb-3">
+          ✈️ Best Airfares
+        </h4>
+        <p>
+          Competitive ticket pricing from trusted airlines.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-xl shadow">
+        <h4 className="text-xl font-bold mb-3">
+          🕋 Umrah Specialists
+        </h4>
+        <p>
+          Carefully selected Umrah packages and support.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-xl shadow">
+        <h4 className="text-xl font-bold mb-3">
+          📞 Personal Service
+        </h4>
+        <p>
+          Real travel consultants ready to assist.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
       {/* Umrah Packages */}
       <section className="bg-green-100 py-20">
 
@@ -137,6 +188,26 @@ export default function Home() {
 
         </div>
       </section>
+
+<section className="bg-green-800 text-white py-20">
+  <div className="max-w-4xl mx-auto text-center px-6">
+
+    <h3 className="text-4xl font-bold mb-6">
+      Need a Custom Travel Quote?
+    </h3>
+
+    <p className="mb-8 text-lg">
+      Tell us your travel requirements and we'll prepare a personalised quotation.
+    </p>
+
+    <button className="bg-white text-green-800 px-8 py-3 rounded-lg font-bold">
+      Request a Quote
+    </button>
+
+  </div>
+</section>
+
+
 
       {/* Footer */}
       <footer className="bg-green-900 text-white py-8 text-center">
