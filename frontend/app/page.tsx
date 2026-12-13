@@ -1,14 +1,22 @@
+import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
 
       {/* Header */}
-      <header className="bg-green-800 text-white">
-        <div className="max-w-7xl mx-auto flex justify-between items-center px-8 py-5">
-          <h1 className="text-3xl font-bold">
-            HALAL'N THAYYIB TRAVEL
-          </h1>
+      <header className="bg-black text-white">
+        <div className="max-w-7xl mx-auto flex justify-between items-center px-8 py-6">
+          <div className="flex items-center gap-4">
 
+          <Image
+            src="/images/logo.png"
+            alt="HALAL'N THAYYIB"
+            width={340}
+            height={85}
+            priority
+          />
+
+        </div>
           <nav className="hidden md:flex gap-8">
             <a href="#">Home</a>
             <a href="#">Flights</a>
@@ -24,7 +32,7 @@ export default function Home() {
       <section className="bg-green-50 py-24">
         <div className="max-w-6xl mx-auto text-center px-6">
 
-          <h2 className="text-6xl font-bold text-green-800 mb-6">
+          <h2 className="text-6xl font-bold text-teal-600 mb-6">
             Travel the World with Confidence
           </h2>
 
@@ -57,7 +65,7 @@ export default function Home() {
                 className="border rounded-lg p-3"
               />
 
-              <button className="bg-green-700 text-white rounded-lg p-3 font-semibold">
+              <button className="bg-teal-600 text-white rounded-lg p-3 font-semibold">
                 Search Flights
               </button>
 
@@ -153,7 +161,7 @@ export default function Home() {
 
 
       {/* Umrah Packages */}
-      <section className="bg-green-100 py-20">
+      <section className="bg-teal-50 py-20">
 
         <div className="max-w-6xl mx-auto px-6">
 
@@ -189,7 +197,7 @@ export default function Home() {
         </div>
       </section>
 
-<section className="bg-green-800 text-white py-20">
+<section className="bg-black text-white py-20">
   <div className="max-w-4xl mx-auto text-center px-6">
 
     <h3 className="text-4xl font-bold mb-6">
@@ -200,7 +208,7 @@ export default function Home() {
       Tell us your travel requirements and we'll prepare a personalised quotation.
     </p>
 
-    <button className="bg-white text-green-800 px-8 py-3 rounded-lg font-bold">
+    <button className="bg-white text-teal-600 px-8 py-3 rounded-lg font-bold">
       Request a Quote
     </button>
 
